@@ -1,0 +1,99 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #000000;
+    padding: 30px;
+    text-align: center;
+}
+image{
+    background-color: rgb(232, 37, 37);
+}
+header{
+    background-color: rgb(232, 37, 37);
+    padding:28px 36px;
+    gap:20px;
+    border:10px solid green;
+    border-radius: 50px;
+
+}
+h1{
+    background-color: rgb(232, 37, 37);
+    border-color: green;
+    border:10px solid green;
+    border-radius: 50px;
+}
+.card{
+    background: #f69696;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 10px 10px 10px gray;
+}
+h2{
+    background-color: rgb(232, 190, 37);
+    border:5px solid green;
+    border-radius: 50px;
+    font: bold;
+}
+h3{
+    background-color: rgb(232, 190, 37);
+    border:5px solid green;
+    border-radius: 50px;
+    font:bold
+}
+h4{
+    background-color: rgb(232, 190, 37);
+    border:5px solid green;
+    border-radius: 50px;
+    font:bold
+}
+section{
+    background-color: rgb(232, 37, 37);
+    border:10px solid green;
+    border-radius: 50px;
+}
+aside{
+    background-color: rgb(232, 37, 37);
+    border:10px solid green;
+    border-radius: 50px;
+}
+p{
+    background-color: #0edbff;
+    border-radius: 60px;
+}
+li{
+    background-color: #D6DCDD;
+}
+.carousel-indicators [data-bs-target] {
+    background-color: #ff0000; /* Color rojo personalizado */
+    width: 15px;
+    height: 4px;
+    border-radius: 0; /* Eliminar el borde redondeado si lo deseas */
+}
+.carousel-indicators .active {
+    background-color: #0000ff; /* Color azul para el activo */
+}
+form{
+    text-align: center;
+    background-color: #325632;
+    border-radius: 100px;
+    font-style: normal;
+    font: bold;
+}
+/*
+img{
+    width: 200px;
+    height: 200px;
+}*/
+footer{
+    background-color: rgb(232, 37, 37);
+    border:10px solid green;
+    border-radius: 50px;
+    padding:18px 36px;border-radius:10px;
+    
+}
+
+/*.logo{
+background:linear-gradient(130deg,var(--accent),var(--gold));
+display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;
+color:#490202;box-shadow:0 6px 20px rgba(214,40,40,0.18);
+}*/

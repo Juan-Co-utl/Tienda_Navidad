@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="description" content="Este es El ultimo proyecto para aplicaciones web">
+<meta name="keywords" content="Estructura, HTML5, Navidad, Magia, Decoración, JSON, javascript, Arbol">
+<meta name="author" content="Corral Hernández Juan Manuel">
+<link rel="stylesheet" href="Estilos.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<header>
+<div class="brand">
+<img src="/tienda_Navidad/Imagenes/LogoNavidad.png" alt="Logo Navidad Mágica" class="logo">
+<center><h1>Navidad Mágica</h1></center>
+</div>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Index</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+        <li class="nav-item">
+          <a class="nav-link" href="Productos.html">Productos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+
+
+<main class="contacto-main">
+<section class="form-section">
+<h2>Contacto</h2>
+<form id="contactForm">
+<label for="nombre">Nombre completo</label>
+<input type="text" id="nombre" name="nombre" size="17" required>
+
+
+
+<label for="email">Correo electrónico</label>
+<input type="email" id="email" name="email" size="17" required>
+
+
+<label for="telefono">Teléfono</label>
+<input type="tel" id="telefono" name="telefono" size="17">
+
+
+<label for="asunto">Asunto</label>
+<input type="text" id="asunto" name="asunto" size="17">
+
+
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje" name="mensaje" rows="1"></textarea>
+
+
+<button type="submit" class="btn">Enviar</button>
+</form>
+
+
+<div id="status"></div>
+
+<!-- Contenedor donde se mostrarán los productos -->
+<div class="contenedor">
+<h3> Productos guardados</h3>
+<div id="listaProductos"></div>
+<button id="btnBorrarTodo" class="delete">Borrar todos</button>
+</div>
+
+<script>
+// Guardar en localStorage (práctica vista)
+const form = document.getElementById('contactForm');
+const status = document.getElementById('status');
+
+
+form.addEventListener('submit', function(e){
+e.preventDefault();
+const datos = {
+nombre: form.nombre.value,
+email: form.email.value,
+telefono: form.telefono.value,
+asunto: form.asunto.value,
+mensaje: form.mensaje.value,
+fecha: new Date().toISOString()
+};
+
+
+// Recuperar array existente
+const almacenados = JSON.parse(localStorage.getItem('mensajesContacto') || '[]');
+almacenados.push(datos);
+localStorage.setItem('mensajesContacto', JSON.stringify(almacenados));
+
+
+status.textContent = 'Mensaje guardado en localStorage. ¡Gracias!';
+form.reset();
+});
+
+
+
+// Mostrar mensajes guardados (útil para pruebas)
+// const mensajes = JSON.parse(localStorage.getItem('mensajesContacto') || '[]');
+// console.log(mensajes);
+</script>
+</section>
+
+<div class="col">
+                        <div class="contenedor" class="col-md-4">
+                            <h3> Clientes recientes</h3>
+                            <div id="listaClientes"></div>
+                                <button id="btnBorrarTodo" class="delete">Borrar todos</button>
+                            </div>
+                    </div>
+                </div>
+
+<aside>
+<div class="aside-block">
+<h4>Horarios de atención</h4>
+<p>Lun-Vie: 09:00 - 18:00</p>
+<p>Sáb: 10:00 - 15:00</p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+<div

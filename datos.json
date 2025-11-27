@@ -1,0 +1,9 @@
+[
+    {"imagen": "/tienda_Navidad/Imagenes/productoÁrbol.webp","nombre": "Árbol Navideño","descripción": "Árbol de navidad para colocarse en casa.","precio":450},
+    {"imagen": "/tienda_Navidad/Imagenes/productoLuces.jpg","nombre": "Luces Navideñas","descripción": "Luces para decorar ya sea el hogar o el árbol.","precio":520},
+    {"imagen": "/tienda_Navidad/Imagenes/productoEsferas.jpg","nombre": "Esferas Navideñas","descripción": "Esferas relucientes para el árbol.","precio":610},
+    {"imagen": "/tienda_Navidad/Imagenes/productoEnvoltura.jpeg","nombre": "Envolturas de Regalos","descripción": "Envolturas para decorar y ocultar los regalos.","precio":999},
+    {"imagen": "/tienda_Navidad/Imagenes/productoGalletas.jpg","nombre": "Galletas Navideñas","descripción": "Galletas para disfrutar en compañia.","precio":100},
+    {"imagen": "/tienda_Navidad/Imagenes/productoPavo.jpg","nombre": "Pavo Navideño","descripción": "Pavo para la cena con la familia.","precio":999},
+    {"imagen": "/tienda_Navidad/Imagenes/productoManteles.jpg","nombre": "Manteles Navideños","descripción": "Manteles para decorar la mesa.","precio":480}
+]
